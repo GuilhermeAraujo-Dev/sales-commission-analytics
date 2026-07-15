@@ -1,20 +1,32 @@
-# B2B Sales & Commission Database
+# B2B Sales & Commission Database 💼📊
 
-## 📌 Project Overview
-This repository contains a relational database project designed to manage B2B sales operations, track employee performance, and automate commission calculations. It reflects real-world business rules commonly found in corporate ERP systems.
+A relational database project designed to manage B2B sales operations, track employee performance, and automate commission calculations. This repository reflects real-world business rules commonly found in corporate ERP systems.
 
-## 🛠️ Technologies & Skills
-* **Database:** PostgreSQL
-* **Language:** SQL (DDL, DML, DQL)
-* **Concepts:** Relational Modeling, Data Integrity (Foreign Keys, `ON DELETE CASCADE` / `RESTRICT`), Data Aggregation, and `JOIN` operations.
+## ⚙️ Core Concepts Applied
+* **Relational Modeling:** 1:N relationships using Foreign Keys connecting departments, employees, and sales.
+* **Data Integrity:** Implementation of constraints such as `ON DELETE RESTRICT` to prevent orphaned department records, and `ON DELETE CASCADE` for accurate sales data management.
+* **Business Intelligence (BI) Queries:** Utilizing `JOIN` operations, `GROUP BY`, and mathematical aggregations to calculate commissions and analyze revenue.
 
-## 🗄️ Database Schema
-The structure consists of three main tables:
-1. `departments`: Categorizes sales teams and defines specific commission rates.
-2. `employees`: Stores sales representatives linked to their respective departments.
-3. `sales`: Records business transactions, revenue amounts, and the employee responsible.
+## 📂 Project Structure
+
+* `schema.sql`: Contains the DDL (Data Definition Language) to create the tables (`departments`, `employees`, `sales`) and define their relationships.
+* `data.sql`: Contains the DML (Data Manipulation Language) to seed the database with mock sales teams, employee records, and business transactions.
+* `queries.sql`: A collection of analytical business queries, including:
+  * Individual commission payouts based on department rates.
+  * Total revenue generated per employee.
+  * Department performance and active employee count.
 
 ## 🚀 How to Run
-1. Execute `schema.sql` to build the tables and relationships.
-2. Execute `data.sql` to populate the database with sample data.
-3. Execute `queries.sql` to extract analytical reports, such as individual commission payouts and total department revenue.
+
+1. Clone this repository:
+```bash
+git clone https://github.com/GuilhermeAraujo-Dev/sales-commission-analytics.git
+```
+2. Open your preferred SQL client (e.g., DBeaver, pgAdmin, DataGrip).
+3. Execute the schema.sql file first to build the database and tables.
+4. Execute the data.sql file to populate the tables with mock data.
+5. Run any of the commands in queries.sql to test the data extraction and reporting.
+
+## 👨‍💻 Author
+**Guilherme Araújo**
+* GitHub: [View my profile](https://github.com/GuilhermeAraujo-Dev)
