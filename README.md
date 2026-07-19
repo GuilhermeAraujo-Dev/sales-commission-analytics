@@ -29,4 +29,4 @@ git clone https://github.com/GuilhermeAraujo-Dev/sales-commission-analytics.git
 
 ## 👨‍💻 Author
 **Guilherme Araújo**
-* GitHub: [View my profile](https://github.com/GuilhermeAraujo-Dev)
+* Github: [View my profile](https://github.com/GuilhermeAraujo-Dev)
